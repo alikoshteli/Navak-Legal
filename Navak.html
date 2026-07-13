@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navak — Music Practice Tracker</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0F0F1A;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+    .hero {
+      text-align: center;
+      padding: 80px 0 60px;
+      border-bottom: 1px solid #2a2a3a;
+    }
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #E94560, #ff6b6b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 12px;
+    }
+    .hero .tagline {
+      font-size: 22px;
+      color: #8a8aa0;
+      margin-bottom: 8px;
+    }
+    .hero .desc {
+      font-size: 16px;
+      color: #6a6a80;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .features {
+      padding: 60px 0;
+      border-bottom: 1px solid #2a2a3a;
+    }
+    .features h2 {
+      text-align: center;
+      font-size: 28px;
+      color: #fff;
+      margin-bottom: 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1a1a2e;
+      border-radius: 12px;
+      padding: 24px;
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-2px); }
+    .card .icon { font-size: 28px; margin-bottom: 12px; }
+    .card h3 { color: #E94560; font-size: 16px; margin-bottom: 8px; }
+    .card p { color: #8a8aa0; font-size: 14px; }
+
+    .legal {
+      padding: 60px 0;
+      border-bottom: 1px solid #2a2a3a;
+    }
+    .legal h2 {
+      text-align: center;
+      font-size: 28px;
+      color: #fff;
+      margin-bottom: 32px;
+    }
+    .legal-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .legal-links a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      text-decoration: none;
+      padding: 16px 28px;
+      border-radius: 10px;
+      font-size: 15px;
+      transition: all 0.2s;
+    }
+    .legal-links a:hover {
+      background: #2a2a3e;
+      color: #E94560;
+    }
+
+    .download {
+      padding: 60px 0;
+      border-bottom: 1px solid #2a2a3a;
+      text-align: center;
+    }
+    .download h2 { color: #fff; font-size: 28px; margin-bottom: 12px; }
+    .download p { color: #8a8aa0; margin-bottom: 24px; }
+    .download a {
+      display: inline-block;
+      background: #E94560;
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 36px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    .download a:hover { background: #d63850; }
+
+    .footer {
+      text-align: center;
+      padding: 32px 0;
+      color: #4a4a60;
+      font-size: 13px;
+    }
+    .footer a { color: #8a8aa0; text-decoration: none; }
+    .footer a:hover { color: #E94560; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="container">
+      <h1>Navak</h1>
+      <p class="tagline">Track your practice. Improve faster.</p>
+      <p class="desc">A music practice companion for musicians — track sessions, use a tuner and metronome, record audio, manage repertoire, and review your progress.</p>
+    </div>
+  </div>
+
+  <div class="features">
+    <div class="container">
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="card"><div class="icon">&#x1F4CA;</div><h3>Practice Tracking</h3><p>Log sessions, track time, set goals, and monitor streaks. See your progress with weekly charts and statistics.</p></div>
+        <div class="card"><div class="icon">&#x1F50A;</div><h3>Tuner &amp; Pitch Detection</h3><p>Real-time chromatic tuner with pitch detection. Visual feedback for accurate tuning of any instrument.</p></div>
+        <div class="card"><div class="icon">&#x23F1;</div><h3>Metronome</h3><p>Full-featured metronome with tap tempo, adjustable time signatures, and accent beats.</p></div>
+        <div class="card"><div class="icon">&#x1F3B5;</div><h3>Notation Practice</h3><p>Practice reading sheet music with random note generation, clef selection, and scored feedback.</p></div>
+        <div class="card"><div class="icon">&#x1F3A4;</div><h3>Audio Recording</h3><p>Record practice sessions and performances. Playback with waveform visualization.</p></div>
+        <div class="card"><div class="icon">&#x1F4D6;</div><h3>Repertoire &amp; Journal</h3><p>Manage your sheet music, PDFs, and lesson notes. Keep a practice journal with attachments.</p></div>
+        <div class="card"><div class="icon">&#x2601;</div><h3>Cloud Backup</h3><p>Optional Google Drive backup keeps your data safe across devices.</p></div>
+        <div class="card"><div class="icon">&#x1F512;</div><h3>Privacy First</h3><p>All data stays on your device. No analytics, no tracking, no data collection.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="legal">
+    <div class="container">
+      <h2>Legal</h2>
+      <div class="legal-links">
+        <a href="privacy.html">&#x1F6E1;&#xFE0F; Privacy Policy</a>
+        <a href="terms.html">&#x1F4DC; Terms of Use</a>
+        <a href="deletion.html">&#x1F5D1;&#xFE0F; Data Deletion</a>
+        <a href="faq.html">&#x2753; FAQ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="download">
+    <div class="container">
+      <h2>Get Navak</h2>
+      <p>Available on the Google Play Store.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.navak.navak" target="_blank">Download on Google Play</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="container">
+      <p><a href="index.html" style="color:#E94560;">&larr; Ajhang</a> &middot; &copy; 2026 Navak. All rights reserved. &middot; <a href="mailto:navakapp@outlook.com">navakapp@outlook.com</a></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — Navak</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0F0F1A;
+      color: #e0e0e0;
+      line-height: 1.8;
+    }
+    .container { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+    nav { padding: 20px 0; border-bottom: 1px solid #2a2a3a; }
+    nav a { color: #E94560; text-decoration: none; font-size: 14px; }
+    nav a:hover { text-decoration: underline; }
+    .content { padding: 48px 0 64px; }
+    .content h1 { font-size: 32px; color: #fff; margin-bottom: 8px; }
+    .content .lead { color: #8a8aa0; font-size: 15px; margin-bottom: 40px; }
+    .faq-item { border-bottom: 1px solid #2a2a3a; padding: 20px 0; }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q {
+      font-size: 16px;
+      font-weight: 600;
+      color: #E94560;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+    .faq-q:hover { color: #ff6b6b; }
+    .faq-q .arrow { color: #6a6a80; font-size: 14px; transition: transform 0.2s; }
+    .faq-q.open .arrow { transform: rotate(180deg); }
+    .faq-a {
+      font-size: 15px;
+      color: #b0b0c0;
+      margin-top: 12px;
+      display: none;
+    }
+    .faq-a.open { display: block; }
+    .faq-a a { color: #E94560; }
+    .footer { text-align: center; padding: 24px 0; color: #4a4a60; font-size: 13px; border-top: 1px solid #2a2a3a; }
+    .footer a { color: #8a8aa0; text-decoration: none; }
+    .footer a:hover { color: #E94560; }
+  </style>
+</head>
+<body>
+  <nav><div class="container"><a href="index.html">&larr; Ajhang</a></div></nav>
+  <div class="content">
+    <div class="container">
+      <h1>Frequently Asked Questions</h1>
+      <p class="lead">Everything you need to know about Navak.</p>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          What is Navak? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">Navak is a music practice companion for Android. It helps you track practice sessions, tune your instrument, use a metronome, practice notation, record audio, manage repertoire, and review your progress over time.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          Is Navak free? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">Yes, Navak is free to download and use. Core features like practice tracking, tuner, metronome, recording, and repertoire management are included. Optional Pro features are available via subscription or lifetime purchase through Google Play.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          Is my data private? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">Absolutely. All your data is stored locally on your device. Navak contains no analytics, no tracking, and no data collection. We never see your practice data. See our <a href="privacy.html">Privacy Policy</a> for details.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          How do I back up my data? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">You can enable optional Google Drive backup from Settings. Your data will be stored in a "Navak Backup" folder in your personal Google Drive. Only you can access it. You can also create local backups and export them.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          How do I delete my data? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">To delete local data, go to Android Settings &rarr; Apps &rarr; Navak &rarr; Storage &rarr; Clear Data, or uninstall the app. If you used Google Drive backup, delete the "Navak Backup" folder from your Drive. See <a href="deletion.html">Data Deletion</a> for instructions.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          What is Navak Pro? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">Navak Pro unlocks additional features such as unlimited recordings, advanced statistics, custom instrument profiles, and more. Pro is available as a subscription or a lifetime purchase. A free trial is available for new users.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          How do I cancel my subscription? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">Subscriptions are managed entirely through Google Play. Open the Google Play Store &rarr; Menu &rarr; Subscriptions &rarr; Select Navak &rarr; Cancel. You can continue using Pro features until the end of the billing period.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          Is Navak available on iOS? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">Currently, Navak is only available on Android via the Google Play Store. An iOS version is not yet available.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          How do I use the tuner? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">Open the Tuner from the Tools tab. Grant microphone permission when prompted. Play a note on your instrument and the tuner will display the detected pitch, note name, and tuning accuracy with visual feedback.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          Can I record my practice sessions? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">Yes. Open the Recorder from the Tools tab. Tap the record button to start, and tap again to stop. Recordings are saved locally on your device and can be played back, renamed, or deleted from the Recorder screen.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+          How do I contact support? <span class="arrow">&#x25BC;</span>
+        </div>
+        <div class="faq-a">Email us at <a href="mailto:navakapp@outlook.com">navakapp@outlook.com</a>. We aim to respond within 1-2 business days.</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <div class="container">
+      <p>&copy; 2026 Navak. All rights reserved. &middot; <a href="Navak.html">Navak</a></p>
+    </div>
+  </div>
+</body>
+</html>
